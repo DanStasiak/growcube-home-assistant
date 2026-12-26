@@ -1,3 +1,5 @@
+<p align="center"><a href="https://www.stasiak.net"><img src="https://www.stasiak.net/brand/banner-github.png" width="100%" alt="Dan Stasiak: Home Assistant tools, 3D prints, smart caravan"></a></p>
+
 # 🌿 GrowCube Home Assistant Integration
 
 [![hass-version](https://img.shields.io/badge/Home%20Assistant-2024.5+-blue?logo=home-assistant)](https://www.home-assistant.io)
